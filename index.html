@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="CC-Commons — キャリアコンサルタントの活動発信。note、メールマガジン、キャリア支援に役立つリンク集。" />
+<link rel="icon" href="data:," />
+<title>CC-Commons — キャリアコンサルタントの活動発信</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#f5f7f5;
+--bg-elev:#ffffff;
+--bg-soft:#edf1ee;
+--ink:#151b17;
+--ink-2:#47534b;
+--ink-3:#6e7d72;
+--line:#e1e6e2;
+--line-strong:#ccd6cf;
+--accent:#0c6b4f;
+--accent-ink:#ffffff;
+--accent-soft:#e1efe7;
+--accent-2:#b97e14;
+--chip-bg:#ffffff;
+--shadow:0 1px 2px rgba(21,27,23,.05), 0 12px 32px rgba(21,27,23,.06);
+--shadow-sm:0 1px 2px rgba(21,27,23,.05), 0 4px 14px rgba(21,27,23,.05);
+--radius:20px;
+--header-h:60px;
+}
+@media (prefers-color-scheme: dark){
+:root{
+--bg:#0f1311;
+--bg-elev:#171c19;
+--bg-soft:#1d2420;
+--ink:#edf2ee;
+--ink-2:#b7c2ba;
+--ink-3:#8b988f;
+--line:#28312b;
+--line-strong:#3a453d;
+--accent:#63c493;
+--accent-ink:#0b1712;
+--accent-soft:#1e2f27;
+--accent-2:#dfae54;
+--chip-bg:#171c19;
+--shadow:0 1px 2px rgba(0,0,0,.35), 0 12px 32px rgba(0,0,0,.3);
+--shadow-sm:0 1px 2px rgba(0,0,0,.3), 0 4px 14px rgba(0,0,0,.25);
+}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+background:var(--bg);
+color:var(--ink);
+font-family:"Noto Sans JP", system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif;
+line-height:1.75;
+font-size:16px;
+-webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+button,[role="button"],input,select{font:inherit}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}
+h1,h2,h3,.brand{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+@media(min-width:760px){.wrap{padding:0 28px}}
+
+/* top nav — always visible, one click to every section */
+.topnav{
+position:sticky;top:0;z-index:30;
+background:color-mix(in srgb, var(--bg) 86%, transparent);
+backdrop-filter:blur(12px);
+-webkit-backdrop-filter:blur(12px);
+border-bottom:1px solid var(--line);
+}
+.topnav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.brand{font-weight:900;letter-spacing:.01em;text-decoration:none;font-size:19px;white-space:nowrap}
+.brand span{color:var(--accent)}
+.navlinks{display:flex;gap:2px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.navlinks a{
+text-decoration:none;font-size:13.5px;font-weight:700;color:var(--ink-2);
+padding:8px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;
+}
+.navlinks a:hover{background:var(--bg-soft);color:var(--ink)}
+.navlinks a.nav-cta{background:var(--accent);color:var(--accent-ink);margin-left:6px;padding:8px 16px}
+.navlinks a.nav-cta:hover{background:var(--accent);color:var(--accent-ink);opacity:.9}
+
+/* hero — compact panel: whole site visible on the first screen */
+.hero{padding-top:20px;padding-bottom:8px}
+@media(min-width:760px){.hero{padding-top:28px}}
+.hero-panel{
+background:var(--bg-elev);border:1px solid var(--line);border-radius:26px;
+box-shadow:var(--shadow);padding:26px 22px;
+}
+@media(min-width:760px){.hero-panel{padding:34px 36px}}
+.hero-grid{display:grid;gap:24px}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.4fr .8fr;gap:36px;align-items:start}}
+.kicker{
+display:inline-flex;align-items:center;gap:8px;
+font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--accent);margin:0 0 10px;
+}
+.kicker::before{content:"";width:26px;height:2px;background:var(--accent);display:inline-block;border-radius:2px}
+h1{
+font-size:clamp(36px, 6vw, 54px);
+line-height:1.1;margin:0 0 12px;font-weight:900;letter-spacing:.01em;
+}
+.hero-lead{font-size:15.5px;line-height:1.9;color:var(--ink-2);margin:0;max-width:38em}
+.hero-lead strong{color:var(--ink)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{
+font-size:12.5px;font-weight:500;border:1px solid var(--line-strong);
+padding:5px 12px;border-radius:999px;background:var(--bg);color:var(--ink-2);
+}
+.contact-card{
+background:var(--bg-soft);border-radius:18px;padding:20px;
+}
+.contact-card h2{font-size:15px;margin:0 0 6px;letter-spacing:.03em}
+.contact-card p{margin:0 0 14px;font-size:14px;line-height:1.8;color:var(--ink-2)}
+.mail-btn{
+display:flex;align-items:center;justify-content:space-between;gap:12px;
+background:var(--accent);color:var(--accent-ink);text-decoration:none;
+padding:12px 16px;border-radius:12px;font-weight:700;font-size:14.5px;word-break:break-all;
+}
+.mail-btn>span:first-child{min-width:0}
+.mail-btn:hover{opacity:.92}
+.mail-btn small{display:block;font-weight:400;opacity:.85;font-size:12px}
+.contact-note{font-size:12.5px;color:var(--ink-3);margin:12px 0 0;line-height:1.7}
+
+/* quick menu tiles — every destination from the first screen */
+.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+@media(min-width:860px){.quick-grid{grid-template-columns:repeat(4,1fr);gap:12px}}
+.quick-tile{
+display:flex;flex-direction:column;gap:2px;text-decoration:none;
+border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--bg);
+transition:border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+.quick-tile:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.quick-tile .qt-label{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.quick-tile .qt-title{font-weight:900;font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;font-size:15.5px;line-height:1.4;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.quick-tile .qt-title .arr{color:var(--accent);font-weight:700}
+.quick-tile .qt-sub{font-size:12.5px;color:var(--ink-3);line-height:1.5;word-break:break-all}
+
+/* sections */
+section.block{padding:36px 0 8px;scroll-margin-top:calc(var(--header-h) + 10px)}
+@media(min-width:760px){section.block{padding:44px 0 8px}}
+.sec-head{margin-bottom:18px}
+.sec-head h2{
+font-size:clamp(24px,3.6vw,32px);line-height:1.25;margin:0;font-weight:900;
+}
+.sec-head p{margin:6px 0 0;color:var(--ink-2);font-size:14.5px;max-width:52em}
+.sec-num{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--accent-2);margin-bottom:4px}
+
+/* publishing */
+.pub-grid{display:grid;gap:14px}
+@media(min-width:860px){.pub-grid{grid-template-columns:1fr 1fr;align-items:start}}
+.card{
+background:var(--bg-elev);border:1px solid var(--line);border-radius:var(--radius);
+padding:22px;box-shadow:var(--shadow-sm);
+}
+.card-wide{grid-column:1 / -1}
+.card-label{font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--accent);margin:0 0 6px}
+.card h3{font-size:19px;line-height:1.4;margin:0 0 8px;font-weight:900}
+.card p{margin:0 0 12px;color:var(--ink-2);font-size:14.5px}
+.text-link{
+display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px;
+color:var(--accent);text-decoration:none;border-bottom:2px solid color-mix(in srgb, var(--accent) 30%, transparent);
+padding-bottom:2px;min-height:36px;
+}
+.text-link:hover{border-color:var(--accent)}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn{
+display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:14px;
+padding:10px 16px;border-radius:999px;border:1px solid var(--line-strong);background:var(--bg);color:var(--ink);
+min-height:44px;
+}
+.btn-primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:hover{filter:brightness(.98)}
+
+.issues{margin-top:16px;border-top:1px solid var(--line);display:grid;gap:0}
+@media(min-width:860px){.issues{grid-template-columns:1fr 1fr;column-gap:28px}}
+.issue{
+display:flex;align-items:center;justify-content:space-between;gap:12px;
+padding:10px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;
+}
+.issue-date{font-weight:700;font-size:15px}
+.issue-actions{display:flex;gap:8px}
+.mini-btn{
+display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:13.5px;font-weight:700;
+padding:8px 14px;border-radius:999px;border:1px solid var(--line-strong);background:var(--bg-elev);min-height:44px;
+}
+.mini-btn.audio{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+
+.mag-list{display:grid;gap:12px;margin-top:4px}
+.mag-item{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--bg)}
+.mag-item h4{margin:0 0 4px;font-size:15px}
+.mag-item p{margin:0 0 8px;font-size:13.5px}
+
+/* link collection — search + tabs stay pinned under the header */
+.controls{
+position:sticky;top:var(--header-h);z-index:20;
+background:color-mix(in srgb, var(--bg) 92%, transparent);
+backdrop-filter:blur(10px);
+-webkit-backdrop-filter:blur(10px);
+padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:4px;
+}
+.search-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search-box{flex:1 1 260px;position:relative}
+.search-box input{
+width:100%;padding:12px 16px 12px 42px;border-radius:999px;border:1px solid var(--line-strong);
+background:var(--bg-elev);color:var(--ink);outline:none;box-shadow:var(--shadow-sm);
+}
+.search-box input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent)}
+.search-icon{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--ink-3);pointer-events:none;font-size:16px}
+.result-count{font-size:13px;color:var(--ink-3);white-space:nowrap}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.tab{
+border:1px solid var(--line-strong);background:var(--chip-bg);color:var(--ink-2);
+padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:500;cursor:pointer;min-height:44px;
+display:inline-flex;align-items:center;gap:7px;
+}
+.tab .tab-count{
+font-size:11px;font-weight:700;background:var(--bg-soft);color:var(--ink-3);
+border-radius:999px;padding:1px 7px;line-height:1.5;
+}
+.tab[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:700}
+.tab[aria-selected="true"] .tab-count{background:color-mix(in srgb, var(--accent-ink) 22%, transparent);color:var(--accent-ink)}
+.tab:hover{border-color:var(--accent)}
+
+.cat-group{padding:22px 0 6px}
+.cat-group.enter{animation:panelIn .28s ease both}
+@keyframes panelIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+.cat-group.enter{animation:none}
+.quick-tile,.link-item{transition:none}
+html{scroll-behavior:auto}
+}
+.cat-head{display:flex;gap:12px;align-items:center;margin-bottom:4px}
+.cat-no{
+font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;color:var(--accent);font-size:14px;
+background:var(--accent-soft);width:32px;height:32px;
+display:inline-flex;align-items:center;justify-content:center;border-radius:50%;flex:0 0 auto;
+}
+.cat-head h3{font-size:20px;margin:0;line-height:1.3;font-weight:900}
+.subhead{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--ink-2);margin:16px 0 10px;display:flex;align-items:center;gap:8px}
+.subhead::after{content:"";flex:1;height:1px;background:var(--line)}
+.link-grid{display:grid;gap:10px}
+@media(min-width:640px){.link-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.link-grid{grid-template-columns:1fr 1fr 1fr}}
+.link-item{
+display:flex;flex-direction:column;gap:3px;text-decoration:none;
+background:var(--bg-elev);border:1px solid var(--line);border-radius:14px;padding:13px 16px;
+min-height:70px;justify-content:center;
+transition:border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+.link-item:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.link-title{font-weight:700;font-size:14.5px;line-height:1.5}
+.link-domain{font-size:12px;color:var(--ink-3);word-break:break-all;line-height:1.4}
+.link-arrow{color:var(--accent);font-weight:700}
+.empty-state{
+display:none;text-align:center;padding:36px 16px;border:1px dashed var(--line-strong);border-radius:var(--radius);
+color:var(--ink-2);background:var(--bg-elev);margin-top:20px;
+}
+.empty-state.show{display:block}
+
+/* phones — compact two-row header, one-row swipeable tab bar, tighter panels */
+@media(max-width:680px){
+.topnav-inner{gap:2px;padding-top:6px;padding-bottom:6px}
+.brand{font-size:18px}
+.navlinks{width:100%;justify-content:flex-start;gap:2px}
+.navlinks a{font-size:12.5px;padding:10px 7px;white-space:nowrap}
+.navlinks a.nav-cta{margin-left:auto;padding:10px 12px}
+.hero{padding-top:14px}
+.hero-panel{padding:22px 18px;border-radius:22px}
+.card{padding:19px}
+section.block{padding:30px 0 6px}
+.controls{padding:10px 0}
+.tabs{
+flex-wrap:nowrap;overflow-x:auto;max-width:100%;
+padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto}
+.mail-btn{font-size:13.5px;padding:12px 14px}
+.issue{gap:8px}
+.footer-inner{flex-direction:column;align-items:flex-start;gap:6px}
+}
+
+footer{border-top:1px solid var(--line);padding:24px 0 calc(36px + env(safe-area-inset-bottom));margin-top:32px}
+.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer p{margin:0;font-size:13px;color:var(--ink-3)}
+footer a{font-size:13px}
+
+.hidden{display:none!important}
+#contact{scroll-margin-top:calc(var(--header-h) + 10px)}
+:focus-visible{outline:3px solid color-mix(in srgb, var(--accent) 45%, transparent);outline-offset:2px}
+</style>
+</head>
+<body>
+<header class="topnav" id="topnav">
+<div class="wrap topnav-inner">
+<a class="brand" href="#top">CC<span>-</span>Commons</a>
+<nav class="navlinks" aria-label="ページ内案内">
+<a href="#publishing">発信</a>
+<a href="#links">お役立ちリンク集</a>
+<a href="#contact">お問い合わせ</a>
+<a class="nav-cta" href="mailto:hideto.matsui+cc@gmail.com">メールで相談</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<!-- Hero / Intro -->
+<div class="wrap hero">
+<div class="hero-panel">
+<div class="hero-grid">
+<div>
+<p class="kicker">キャリアコンサルタントの活動発信</p>
+<h1>CC-Commons</h1>
+<p class="hero-lead">
+キャリアに関するご雑談、ワタシの相談に乗っていただける方はこちらへご連絡ください。<br>
+国家資格キャリアコンサルタントとしての活動や、日々の発信、実務に役立つ情報をまとめています。
+</p>
+<div class="hero-meta" aria-label="主な発信">
+<span class="pill">note — だいたい毎日更新</span>
+<span class="pill">[CCC] Weekly news letter</span>
+<span class="pill">キャリコン関連ニュース</span>
+</div>
+</div>
+<aside class="contact-card" id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title">お問い合わせ</h2>
+<p>キャリアに関するご雑談、ワタシの相談に乗っていただける方は、メールでご連絡ください。</p>
+<a class="mail-btn" href="mailto:hideto.matsui+cc@gmail.com">
+<span><small>E-mail</small>hideto.matsui+cc@gmail.com</span>
+<span aria-hidden="true">→</span>
+</a>
+<p class="contact-note">メールアプリが開きます。ご相談内容は簡潔にお書き添えください。</p>
+</aside>
+</div>
+
+<nav class="quick-grid" aria-label="サイト内メニュー">
+<a class="quick-tile" href="https://note.com/cc_commons" target="_blank" rel="noopener">
+<span class="qt-label">NOTE</span>
+<span class="qt-title">noteを読む <span class="arr" aria-hidden="true">↗</span></span>
+<span class="qt-sub">だいたい毎日更新</span>
+</a>
+<a class="quick-tile" href="#publishing">
+<span class="qt-label">MAIL-MAGAZINE</span>
+<span class="qt-title">メルマガ <span class="arr" aria-hidden="true">→</span></span>
+<span class="qt-sub">[CCC] Weekly news letter ほか</span>
+</a>
+<a class="quick-tile" href="#links">
+<span class="qt-label">LINK COLLECTION</span>
+<span class="qt-title">お役立ちリンク集 <span class="arr" aria-hidden="true">→</span></span>
+<span class="qt-sub">47件のリンクをカテゴリ・検索で</span>
+</a>
+<a class="quick-tile" href="mailto:hideto.matsui+cc@gmail.com">
+<span class="qt-label">CONTACT</span>
+<span class="qt-title">メールで相談 <span class="arr" aria-hidden="true">→</span></span>
+<span class="qt-sub">hideto.matsui+cc@gmail.com</span>
+</a>
+</nav>
+</div>
+</div>
+
+<!-- Publishing -->
+<section class="block" id="publishing" aria-labelledby="publishing-title">
+<div class="wrap">
+<div class="sec-head">
+<div class="sec-num">A — B / PUBLISHING</div>
+<h2 id="publishing-title">発信</h2>
+<p>noteとメールマガジンで、キャリアをめぐる話題と実践知を発信しています。</p>
+</div>
+
+<div class="pub-grid">
+<!-- A. note -->
+<article class="card">
+<p class="card-label">A. NOTE</p>
+<h3>CC-Commonsのnote</h3>
+<p>『戦略的キャリア構築』の支援を目標に、最近の話題を解説しながら自律的なキャリアを切り拓くための実践知を発信します。だいたい毎日更新しています。</p>
+<a class="text-link" href="https://note.com/cc_commons" target="_blank" rel="noopener">CC-Commonsのnote を読む <span aria-hidden="true">↗</span></a>
+<div class="btn-row">
+<a class="btn btn-primary" href="https://note.com/cc_commons" target="_blank" rel="noopener">note.com/cc_commons</a>
+</div>
+</article>
+
+<!-- B (2)(3) summary -->
+<article class="card">
+<p class="card-label">B. MAIL-MAGAZINE — その他の配信</p>
+<h3>定期的に届く情報源</h3>
+<div class="mag-list">
+<div class="mag-item">
+<h4>キャリコン関連ニュース</h4>
+<p>cc-commonsが毎週2回程度（月・木）配信しています。</p>
+<a class="text-link" href="https://drive.google.com/drive/folders/1TDp6GRvz1KBsOLlri_zJKTuPdVPsybgi?usp=drive_link" target="_blank" rel="noopener">バックナンバーはこちら ↗</a>
+</div>
+<div class="mag-item">
+<h4>メールマガジン労働情報</h4>
+<p>労働政策研究・研修機構が週2回（水・金）に発行しています。</p>
+<a class="text-link" href="https://drive.google.com/drive/folders/1sSkqMNYJ2QRX9XJ-_5c1xBkctmrRV6x9?usp=drive_link" target="_blank" rel="noopener">バックナンバーはこちら ↗</a>
+</div>
+</div>
+</article>
+
+<!-- B (1) Weekly news letter -->
+<article class="card card-wide">
+<p class="card-label">B. MAIL-MAGAZINE (1)</p>
+<h3>[CCC] Weekly news letter</h3>
+<p>cc-commonsが発行しているレポートです。その週のニュース記事などをいくつかピックアップして解説などを加えてレポートにまとめています。まだ試行錯誤中です。このレポートはポッドキャスト（音声版）も試作しています。</p>
+<div class="btn-row">
+<a class="btn btn-primary" href="https://drive.google.com/drive/folders/1bBHk4gXtPCOytZXQP7KHJXSqCBA2zDOr?usp=drive_link" target="_blank" rel="noopener">過去のレポートはこちら</a>
+<a class="btn" href="https://drive.google.com/drive/folders/1GEOpN__4kGRtO_jyK0rM_ZG4nBPvUuEj?usp=drive_link" target="_blank" rel="noopener">🎧 ポッドキャスト（音声ファイル）はこちら</a>
+</div>
+
+<div class="issues" role="list" aria-label="各号一覧">
+<div class="issue" role="listitem">
+<div class="issue-date">20261127号</div>
+<div class="issue-actions">
+<a class="mini-btn" href="https://docs.google.com/document/d/1X6hheEMciUIWXSQic-rQuwMHhRD2f4iaUY2f7b1pjGI/edit?usp=drive_link" target="_blank" rel="noopener">読む ↗</a>
+<a class="mini-btn audio" href="https://drive.google.com/file/d/1QT8K85sTT-OQ4h71Rk6ieSaRbymwv61k/view?usp=drive_link" target="_blank" rel="noopener">音声版 ↗</a>
+</div>
+</div>
+<div class="issue" role="listitem">
+<div class="issue-date">20261120号</div>
+<div class="issue-actions">
+<a class="mini-btn" href="https://docs.google.com/document/d/1_-EaOEPzz6tqFH4K5gOznTFo5-bInVWjabw7Qpwqod8/edit?usp=drive_link" target="_blank" rel="noopener">読む ↗</a>
+<a class="mini-btn audio" href="https://drive.google.com/file/d/1cQyc60EtouZLaga4aGm5nuImJ5q6GtW3/view?usp=drive_link" target="_blank" rel="noopener">音声版 ↗</a>
+</div>
+</div>
+<div class="issue" role="listitem">
+<div class="issue-date">20261113号</div>
+<div class="issue-actions">
+<a class="mini-btn" href="https://docs.google.com/document/d/1hSPsOVvi5NWWPxd-tQQ1WU6uibnk0WAcxf__V53OvlE/edit?usp=drive_link" target="_blank" rel="noopener">読む ↗</a>
+<a class="mini-btn audio" href="https://drive.google.com/file/d/1KuumQkxiW9Gutam6VVB7pJOnuPMNQ27Z/view?usp=drive_link" target="_blank" rel="noopener">音声版 ↗</a>
+</div>
+</div>
+<div class="issue" role="listitem">
+<div class="issue-date">20261106号</div>
+<div class="issue-actions">
+<a class="mini-btn" href="https://docs.google.com/document/d/1K8Mpv8iWwjgVB2xqHWshBGH1xXzwRjFNnVPR3CX9v5U/edit?usp=drive_link" target="_blank" rel="noopener">読む ↗</a>
+<a class="mini-btn audio" href="https://drive.google.com/file/d/1DvcX6N0LNCQRvTQmxS-V60-h3bCvO0m0/view?usp=drive_link" target="_blank" rel="noopener">音声版 ↗</a>
+</div>
+</div>
+<div class="issue" role="listitem">
+<div class="issue-date">20261102おためし号</div>
+<div class="issue-actions">
+<a class="mini-btn" href="https://docs.google.com/document/d/1KrKysQUAuYynDgta-YkAVR8pg4Rq5nlNOT_MsgBIGhU/edit?usp=drive_link" target="_blank" rel="noopener">読む ↗</a>
+<a class="mini-btn audio" href="https://drive.google.com/file/d/1oM9cTm7LCOXE86NRkKSkb976Hp4CTTsw/view?usp=drive_link" target="_blank" rel="noopener">音声版 ↗</a>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- Links -->
+<section class="block" id="links" aria-labelledby="links-title">
+<div class="wrap">
+<div class="sec-head">
+<div class="sec-num">LINK COLLECTION</div>
+<h2 id="links-title">お役立ちリンク集</h2>
+<p>キャリアコンサルタントの登録・更新、法令、実務支援、団体、助成金、自己理解ツールまで。カテゴリのタブで切り替えるか、キーワードで全カテゴリから検索できます。</p>
+</div>
+
+<div class="controls">
+<div class="search-row" role="search">
+<div class="search-box">
+<span class="search-icon" aria-hidden="true">⌕</span>
+<input id="searchInput" type="search" placeholder="リンクを検索 — 例：厚生労働省、助成金、job tag、育児…" aria-label="リンクを検索" autocomplete="off">
+</div>
+<div class="result-count" id="resultCount" aria-live="polite"></div>
+</div>
+<div class="tabs" role="tablist" aria-label="カテゴリで切り替え" id="tabList">
+<button class="tab" role="tab" id="tab-cat1" data-tab="cat1" aria-selected="true" aria-controls="panel-cat1">1. 資格の登録・更新 <span class="tab-count">6</span></button>
+<button class="tab" role="tab" id="tab-cat2" data-tab="cat2" aria-selected="false" aria-controls="panel-cat2" tabindex="-1">2. 最新の法令 <span class="tab-count">5</span></button>
+<button class="tab" role="tab" id="tab-cat3" data-tab="cat3" aria-selected="false" aria-controls="panel-cat3" tabindex="-1">3. 関連する法律 <span class="tab-count">9</span></button>
+<button class="tab" role="tab" id="tab-cat4" data-tab="cat4" aria-selected="false" aria-controls="panel-cat4" tabindex="-1">4. 実務支援・データ <span class="tab-count">4</span></button>
+<button class="tab" role="tab" id="tab-cat5" data-tab="cat5" aria-selected="false" aria-controls="panel-cat5" tabindex="-1">5. 資格団体・試験機関 <span class="tab-count">8</span></button>
+<button class="tab" role="tab" id="tab-cat6" data-tab="cat6" aria-selected="false" aria-controls="panel-cat6" tabindex="-1">6. 助成金・支援制度 <span class="tab-count">8</span></button>
+<button class="tab" role="tab" id="tab-cat7" data-tab="cat7" aria-selected="false" aria-controls="panel-cat7" tabindex="-1">7. 自己理解ツール <span class="tab-count">7</span></button>
+</div>
+</div>
+
+<div id="linkCollection">
+
+<!-- 1 -->
+<div class="cat-group" data-cat="cat1" role="tabpanel" id="panel-cat1" aria-labelledby="tab-cat1">
+<div class="cat-head"><span class="cat-no">1</span><div><h3>資格の登録・更新</h3></div></div>
+<p class="subhead">1-1. 登録と更新の手続き</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat1" href="https://www.career-touroku.org/koushin/" target="_blank" rel="noopener"><span class="link-title">国家資格キャリアコンサルタントWebサイト（登録センター） <span class="link-arrow">↗</span></span><span class="link-domain">career-touroku.org</span></a>
+<a class="link-item" data-cat="cat1" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/career_consultant.html" target="_blank" rel="noopener"><span class="link-title">厚生労働省：キャリアコンサルティング・キャリアコンサルタント <span class="link-arrow">↗</span></span><span class="link-domain">mhlw.go.jp</span></a>
+<a class="link-item" data-cat="cat1" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/career_consultant02.html" target="_blank" rel="noopener"><span class="link-title">厚生労働省：キャリアコンサルタントとして活動している方へ <span class="link-arrow">↗</span></span><span class="link-domain">mhlw.go.jp</span></a>
+<a class="link-item" data-cat="cat1" href="https://careerkousyu.mhlw.go.jp/" target="_blank" rel="noopener"><span class="link-title">キャリアコンサルタント講習検索サイト <span class="link-arrow">↗</span></span><span class="link-domain">careerkousyu.mhlw.go.jp</span></a>
+</div>
+<p class="subhead">1-2. リスクに備える</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat1" href="https://www.allccn.org/join/" target="_blank" rel="noopener"><span class="link-title">ACCN（オールキャリアコンサルタントネットワーク）の団体保険 <span class="link-arrow">↗</span></span><span class="link-domain">allccn.org</span></a>
+<a class="link-item" data-cat="cat1" href="https://www.freelance-jp.org/benefits" target="_blank" rel="noopener"><span class="link-title">フリーランス協会 ベネフィットプラン（会員特典） <span class="link-arrow">↗</span></span><span class="link-domain">freelance-jp.org</span></a>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="cat-group" data-cat="cat2" role="tabpanel" id="panel-cat2" aria-labelledby="tab-cat2">
+<div class="cat-head"><span class="cat-no">2</span><div><h3>最新の法令に関する情報</h3></div></div>
+<p class="subhead">2-1. 最新の法改正・審議状況を知る</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat2" href="https://www.mhlw.go.jp/stf/houdou/index.html" target="_blank" rel="noopener"><span class="link-title">厚生労働省：報道発表資料（プレスリリース） <span class="link-arrow">↗</span></span><span class="link-domain">mhlw.go.jp</span></a>
+<a class="link-item" data-cat="cat2" href="https://www.mhlw.go.jp/stf/topics/bukyoku/soumu/hourei/index.html" target="_blank" rel="noopener"><span class="link-title">厚生労働省：国会提出法案（閣法） <span class="link-arrow">↗</span></span><span class="link-domain">mhlw.go.jp</span></a>
+</div>
+<p class="subhead">2-2. 法改正の「要約」と「影響」を知る</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat2" href="https://www.jil.go.jp/kokunai/mm/index.html" target="_blank" rel="noopener"><span class="link-title">労働政策研究・研修機構（JILPT）：メールマガジン・労働政策トピック <span class="link-arrow">↗</span></span><span class="link-domain">jil.go.jp</span></a>
+<a class="link-item" data-cat="cat2" href="https://jsite.mhlw.go.jp/tokyo-roudoukyoku/" target="_blank" rel="noopener"><span class="link-title">都道府県労働局（東京労働局など）：「新着情報」や「法令・制度」 <span class="link-arrow">↗</span></span><span class="link-domain">jsite.mhlw.go.jp</span></a>
+</div>
+<p class="subhead">2-3. 法令の「原文」を確認する</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat2" href="https://elaws.e-gov.go.jp/" target="_blank" rel="noopener"><span class="link-title">e-Gov法令検索 <span class="link-arrow">↗</span></span><span class="link-domain">elaws.e-gov.go.jp</span></a>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="cat-group" data-cat="cat3" role="tabpanel" id="panel-cat3" aria-labelledby="tab-cat3">
+<div class="cat-head"><span class="cat-no">3</span><div><h3>関連する法律</h3></div></div>
+<p class="subhead">3-1. キャリアコンサルタントの「根拠」</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat3" href="https://laws.e-gov.go.jp/law/344AC0000000064" target="_blank" rel="noopener"><span class="link-title">職業能力開発促進法 <span class="link-arrow">↗</span></span><span class="link-domain">laws.e-gov.go.jp</span></a>
+</div>
+<p class="subhead">3-2. 「働くルール」と「契約」</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat3" href="https://laws.e-gov.go.jp/law/322AC0000000049" target="_blank" rel="noopener"><span class="link-title">労働基準法 <span class="link-arrow">↗</span></span><span class="link-domain">laws.e-gov.go.jp</span></a>
+<a class="link-item" data-cat="cat3" href="https://laws.e-gov.go.jp/law/419AC0000000128" target="_blank" rel="noopener"><span class="link-title">労働契約法 <span class="link-arrow">↗</span></span><span class="link-domain">laws.e-gov.go.jp</span></a>
+</div>
+<p class="subhead">3-3. 「ライフイベント」と「働き方」</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat3" href="https://laws.e-gov.go.jp/law/403AC0000000076" target="_blank" rel="noopener"><span class="link-title">育児・介護休業法 <span class="link-arrow">↗</span></span><span class="link-domain">laws.e-gov.go.jp</span></a>
+<a class="link-item" data-cat="cat3" href="https://laws.e-gov.go.jp/law/346AC0000000068" target="_blank" rel="noopener"><span class="link-title">高年齢者雇用安定法 <span class="link-arrow">↗</span></span><span class="link-domain">laws.e-gov.go.jp</span></a>
+<a class="link-item" data-cat="cat3" href="https://laws.e-gov.go.jp/law/427AC0000000064" target="_blank" rel="noopener"><span class="link-title">女性活躍推進法 <span class="link-arrow">↗</span></span><span class="link-domain">laws.e-gov.go.jp</span></a>
+</div>
+<p class="subhead">3-4. 「職場環境」と「メンタルヘルス」</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat3" href="https://laws.e-gov.go.jp/law/341AC0000000132" target="_blank" rel="noopener"><span class="link-title">労働施策総合推進法（通称：パワハラ防止法） <span class="link-arrow">↗</span></span><span class="link-domain">laws.e-gov.go.jp</span></a>
+<a class="link-item" data-cat="cat3" href="https://laws.e-gov.go.jp/law/347AC0000000057" target="_blank" rel="noopener"><span class="link-title">労働安全衛生法 <span class="link-arrow">↗</span></span><span class="link-domain">laws.e-gov.go.jp</span></a>
+</div>
+<p class="subhead">3-5. 「お金」と「学び直し」</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat3" href="https://laws.e-gov.go.jp/law/349AC0000000116" target="_blank" rel="noopener"><span class="link-title">雇用保険法 <span class="link-arrow">↗</span></span><span class="link-domain">laws.e-gov.go.jp</span></a>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="cat-group" data-cat="cat4" role="tabpanel" id="panel-cat4" aria-labelledby="tab-cat4">
+<div class="cat-head"><span class="cat-no">4</span><div><h3>実務支援・労働市場データ</h3></div></div>
+<div class="link-grid" style="margin-top:14px">
+<a class="link-item" data-cat="cat4" href="https://shigoto.mhlw.go.jp/User/" target="_blank" rel="noopener"><span class="link-title">job tag（職業情報提供サイト・日本版O-NET） <span class="link-arrow">↗</span></span><span class="link-domain">shigoto.mhlw.go.jp</span></a>
+<a class="link-item" data-cat="cat4" href="https://www.jilpt.go.jp/" target="_blank" rel="noopener"><span class="link-title">労働政策研究・研修機構（JILPT） <span class="link-arrow">↗</span></span><span class="link-domain">jilpt.go.jp</span></a>
+<a class="link-item" data-cat="cat4" href="https://www.hellowork.mhlw.go.jp/" target="_blank" rel="noopener"><span class="link-title">ハローワーク インターネットサービス <span class="link-arrow">↗</span></span><span class="link-domain">hellowork.mhlw.go.jp</span></a>
+<a class="link-item" data-cat="cat4" href="https://www.e-stat.go.jp/" target="_blank" rel="noopener"><span class="link-title">e-Stat（政府統計の総合窓口） <span class="link-arrow">↗</span></span><span class="link-domain">e-stat.go.jp</span></a>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="cat-group" data-cat="cat5" role="tabpanel" id="panel-cat5" aria-labelledby="tab-cat5">
+<div class="cat-head"><span class="cat-no">5</span><div><h3>資格団体・試験機関</h3></div></div>
+<div class="link-grid" style="margin-top:14px">
+<a class="link-item" data-cat="cat5" href="https://www.allccn.org/" target="_blank" rel="noopener"><span class="link-title">ACCN（オールキャリアコンサルタントネットワーク） <span class="link-arrow">↗</span></span><span class="link-domain">allccn.org</span></a>
+<a class="link-item" data-cat="cat5" href="https://www.jcda-careera.jp/" target="_blank" rel="noopener"><span class="link-title">特定非営利活動法人 日本キャリア開発協会（JCDA） <span class="link-arrow">↗</span></span><span class="link-domain">jcda-careera.jp</span></a>
+<a class="link-item" data-cat="cat5" href="https://www.career-shiken.org/" target="_blank" rel="noopener"><span class="link-title">特定非営利活動法人 キャリアコンサルティング協議会 <span class="link-arrow">↗</span></span><span class="link-domain">career-shiken.org</span></a>
+<a class="link-item" data-cat="cat5" href="https://career-design.org/" target="_blank" rel="noopener"><span class="link-title">日本キャリアデザイン学会 <span class="link-arrow">↗</span></span><span class="link-domain">career-design.org</span></a>
+<a class="link-item" data-cat="cat5" href="https://jssce.jp/" target="_blank" rel="noopener"><span class="link-title">日本キャリア教育学会 <span class="link-arrow">↗</span></span><span class="link-domain">jssce.jp</span></a>
+<a class="link-item" data-cat="cat5" href="https://jacc.or.jp/" target="_blank" rel="noopener"><span class="link-title">日本キャリア・カウンセリング学会 <span class="link-arrow">↗</span></span><span class="link-domain">jacc.or.jp</span></a>
+<a class="link-item" data-cat="cat5" href="https://www.jaiop.jp/" target="_blank" rel="noopener"><span class="link-title">産業・組織心理学会 (JAIOP) <span class="link-arrow">↗</span></span><span class="link-domain">jaiop.jp</span></a>
+<a class="link-item" data-cat="cat5" href="https://jaas-org.jp/" target="_blank" rel="noopener"><span class="link-title">経営行動科学学会 (JAAS) <span class="link-arrow">↗</span></span><span class="link-domain">jaas-org.jp</span></a>
+</div>
+</div>
+
+<!-- 6 -->
+<div class="cat-group" data-cat="cat6" role="tabpanel" id="panel-cat6" aria-labelledby="tab-cat6">
+<div class="cat-head"><span class="cat-no">6</span><div><h3>助成金・支援制度</h3></div></div>
+<p class="subhead">6-1. 対企業</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat6" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/d01-1.html" target="_blank" rel="noopener"><span class="link-title">人材開発支援助成金（厚生労働省） <span class="link-arrow">↗</span></span><span class="link-domain">mhlw.go.jp</span></a>
+<a class="link-item" data-cat="cat6" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/part_haken/jigyounushi/career.html" target="_blank" rel="noopener"><span class="link-title">キャリアアップ助成金（厚生労働省） <span class="link-arrow">↗</span></span><span class="link-domain">mhlw.go.jp</span></a>
+<a class="link-item" data-cat="cat6" href="https://mirasapo-plus.go.jp/" target="_blank" rel="noopener"><span class="link-title">ミラサポplus（中小企業庁） <span class="link-arrow">↗</span></span><span class="link-domain">mirasapo-plus.go.jp</span></a>
+</div>
+<p class="subhead">6-2. 対個人</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat6" href="https://www.kyufu.mhlw.go.jp/kensaku/" target="_blank" rel="noopener"><span class="link-title">教育訓練給付制度 検索システム（厚生労働省） <span class="link-arrow">↗</span></span><span class="link-domain">kyufu.mhlw.go.jp</span></a>
+<a class="link-item" data-cat="cat6" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/hellotraining/index.html" target="_blank" rel="noopener"><span class="link-title">ハロートレーニング（厚生労働省） <span class="link-arrow">↗</span></span><span class="link-domain">mhlw.go.jp</span></a>
+<a class="link-item" data-cat="cat6" href="https://manapass.mext.go.jp/" target="_blank" rel="noopener"><span class="link-title">マナパス（文部科学省） <span class="link-arrow">↗</span></span><span class="link-domain">manapass.mext.go.jp</span></a>
+</div>
+<p class="subhead">6-3. 検索・まとめ</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat6" href="https://j-net21.smrj.go.jp/snavi/" target="_blank" rel="noopener"><span class="link-title">J-Net21 支援情報ヘッドライン（中小機構） <span class="link-arrow">↗</span></span><span class="link-domain">j-net21.smrj.go.jp</span></a>
+<a class="link-item" data-cat="cat6" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/index.html" target="_blank" rel="noopener"><span class="link-title">雇用・労働関係の助成金（厚生労働省・簡易パンフレット） <span class="link-arrow">↗</span></span><span class="link-domain">mhlw.go.jp</span></a>
+</div>
+</div>
+
+<!-- 7 -->
+<div class="cat-group" data-cat="cat7" role="tabpanel" id="panel-cat7" aria-labelledby="tab-cat7">
+<div class="cat-head"><span class="cat-no">7</span><div><h3>自己理解の深化ツール</h3></div></div>
+<p class="subhead">7-1. 理論に基づいた自己理解ツール</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat7" href="https://www.job-card.mhlw.go.jp/" target="_blank" rel="noopener"><span class="link-title">厚生労働省：マイジョブ・カード <span class="link-arrow">↗</span></span><span class="link-domain">job-card.mhlw.go.jp</span></a>
+<a class="link-item" data-cat="cat7" href="https://www.16personalities.com/ja" target="_blank" rel="noopener"><span class="link-title">16Personalities性格診断 <span class="link-arrow">↗</span></span><span class="link-domain">16personalities.com</span></a>
+<a class="link-item" data-cat="cat7" href="https://tekishoku-navi.jp/" target="_blank" rel="noopener"><span class="link-title">適職診断NAVI <span class="link-arrow">↗</span></span><span class="link-domain">tekishoku-navi.jp</span></a>
+<a class="link-item" data-cat="cat7" href="https://www.123test.com/career-test/" target="_blank" rel="noopener"><span class="link-title">123test：Holland Code Career Test <span class="link-arrow">↗</span></span><span class="link-domain">123test.com</span></a>
+</div>
+<p class="subhead">7-2. 直感的・実践的な自己理解ツール</p>
+<div class="link-grid">
+<a class="link-item" data-cat="cat7" href="https://next.rikunabi.com/goodpoint/" target="_blank" rel="noopener"><span class="link-title">リクナビNEXT：グッドポイント診断 <span class="link-arrow">↗</span></span><span class="link-domain">next.rikunabi.com</span></a>
+<a class="link-item" data-cat="cat7" href="https://miidas.jp/" target="_blank" rel="noopener"><span class="link-title">ミイダス：コンピテンシー診断 <span class="link-arrow">↗</span></span><span class="link-domain">miidas.jp</span></a>
+<a class="link-item" data-cat="cat7" href="https://jp.indeed.com/cm/enneagram" target="_blank" rel="noopener"><span class="link-title">Indeed：エニアグラム適職診断 <span class="link-arrow">↗</span></span><span class="link-domain">jp.indeed.com</span></a>
+</div>
+</div>
+
+</div>
+
+<div class="empty-state" id="emptyState">
+<strong>該当するリンクが見つかりませんでした</strong><br>
+<span style="font-size:14px">キーワードを変えるか、別のカテゴリのタブを選んでみてください。</span><br>
+<button class="btn" id="resetBtn" style="margin-top:14px">検索をリセット</button>
+</div>
+
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap footer-inner">
+<p>Copyright cc-commons 2026</p>
+<p><a href="#top">↑ ページの先頭へ</a> ・ <a href="mailto:hideto.matsui+cc@gmail.com">hideto.matsui+cc@gmail.com</a></p>
+</div>
+</footer>
+
+<script>
+(function(){
+var header = document.getElementById('topnav');
+function setHeaderH(){
+document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+}
+window.addEventListener('resize', setHeaderH);
+setHeaderH();
+
+var input = document.getElementById('searchInput');
+var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+var items = Array.prototype.slice.call(document.querySelectorAll('.link-item'));
+var groups = Array.prototype.slice.call(document.querySelectorAll('.cat-group'));
+var countEl = document.getElementById('resultCount');
+var emptyEl = document.getElementById('emptyState');
+var activeTab = 'cat1';
+
+function normalize(s){ return (s||'').toLowerCase(); }
+
+function setActiveTab(cat, focus){
+tabs.forEach(function(t){
+var on = t.getAttribute('data-tab')===cat;
+t.setAttribute('aria-selected', on ? 'true' : 'false');
+t.tabIndex = on ? 0 : -1;
+if(on && focus) t.focus();
+});
+activeTab = cat;
+}
+
+function apply(animate){
+var q = normalize(input.value.trim());
+var searching = q.length > 0;
+var visible = 0;
+items.forEach(function(el){
+var matchTab = searching || el.getAttribute('data-cat')===activeTab;
+var text = normalize(el.textContent + ' ' + (el.getAttribute('href')||''));
+var matchQ = (!q || text.indexOf(q)!== -1);
+var show = matchTab && matchQ;
+el.classList.toggle('hidden', !show);
+if(show) visible++;
+});
+groups.forEach(function(g){
+if(!searching && g.getAttribute('data-cat')!==activeTab){
+g.classList.add('hidden');
+g.classList.remove('enter');
+return;
+}
+var any = g.querySelectorAll('.link-item:not(.hidden)').length > 0;
+g.classList.toggle('hidden', !any);
+if(any && animate && !searching){
+g.classList.remove('enter');
+void g.offsetWidth;
+g.classList.add('enter');
+}
+var subs = g.querySelectorAll('.subhead');
+subs.forEach(function(sh){
+var grid = sh.nextElementSibling;
+if(!grid) return;
+var has = grid.querySelectorAll('.link-item:not(.hidden)').length > 0;
+sh.classList.toggle('hidden', !has);
+grid.classList.toggle('hidden', !has);
+});
+});
+countEl.textContent = searching
+? visible + ' 件のリンク（全カテゴリから検索中）'
+: visible + ' 件のリンク';
+emptyEl.classList.toggle('show', visible===0);
+}
+
+tabs.forEach(function(tab, idx){
+tab.addEventListener('click', function(){
+if(input.value){ input.value=''; }
+setActiveTab(tab.getAttribute('data-tab'), false);
+apply(true);
+tab.scrollIntoView({block:'nearest', inline:'nearest'});
+});
+tab.addEventListener('keydown', function(e){
+var next = null;
+if(e.key==='ArrowRight') next = tabs[(idx+1)%tabs.length];
+else if(e.key==='ArrowLeft') next = tabs[(idx-1+tabs.length)%tabs.length];
+else if(e.key==='Home') next = tabs[0];
+else if(e.key==='End') next = tabs[tabs.length-1];
+if(next){
+e.preventDefault();
+if(input.value){ input.value=''; }
+setActiveTab(next.getAttribute('data-tab'), true);
+apply(true);
+next.scrollIntoView({block:'nearest', inline:'nearest'});
+}
+});
+});
+input.addEventListener('input', function(){ apply(false); });
+document.getElementById('resetBtn').addEventListener('click', function(){
+input.value='';
+setActiveTab('cat1', false);
+apply(true);
+input.focus();
+});
+apply(false);
+})();
+</script>
+</body>
+</html>
