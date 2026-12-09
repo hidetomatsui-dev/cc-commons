@@ -81,7 +81,14 @@ main{padding:16px 0 8px}
 .card-title{display:flex;align-items:center;gap:9px;font-size:18px;font-weight:700;margin:0}
 .card-title svg.ic{width:21px;height:21px}
 .card-kicker{font-size:11px;letter-spacing:.14em;color:var(--bronze);font-weight:600}
-.dash{display:grid;grid-template-columns:1.04fr .96fr;gap:16px;margin-bottom:16px}
+.dash{display:grid;grid-template-columns:.92fr 1.08fr;gap:16px;margin-bottom:16px;align-items:start}
+.note-desc{margin:0 0 12px;font-size:14.5px}
+.note-meta{margin:0 0 16px}
+.mag-name{font-size:15.5px;margin:0 0 4px;display:flex;align-items:center;gap:8px}
+.mag-name svg.ic{width:18px;height:18px}
+.mag-links{display:flex;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:11px;margin-top:9px}
+.mag-others{margin-top:10px;border-top:1px solid var(--line)}
+.mag-others li:first-child{padding-top:11px}
 
 /* Weekly feature */
 .latest{background:var(--sage-soft);border:1px solid var(--line);border-radius:8px;padding:13px 15px;margin-bottom:12px}
@@ -246,35 +253,38 @@ html{scroll-behavior:auto}
 <section class="view" id="view-home" aria-label="ホーム">
 <div class="dash">
 
-<article class="card" aria-labelledby="home-weekly-title">
+<article class="card" aria-labelledby="home-note-title">
 <div class="card-head">
-<h2 class="card-title" id="home-weekly-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>[CCC] Weekly news letter</h2>
-<span class="card-kicker">Weekly Report</span>
+<h2 class="card-title" id="home-note-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>note</h2>
+<span class="card-kicker">Daily Notes</span>
 </div>
+<p class="note-desc">『戦略的キャリア構築』の支援を目標に、最近の話題を解説しながら自律的なキャリアを切り拓くための実践知を発信します。だいたい毎日更新しています。</p>
+<div class="note-meta"><span class="daily-freq">だいたい毎日更新</span></div>
+<a class="btn primary" href="https://note.com/cc_commons" target="_blank" rel="noopener">note.com/cc_commons を読む<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg></a>
+<div class="card-foot">
+<a class="text-link" href="#/note">noteの紹介ページへ<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</article>
+
+<article class="card" aria-labelledby="home-mag-title">
+<div class="card-head">
+<h2 class="card-title" id="home-mag-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>メールマガジン</h2>
+<span class="card-kicker">Mail Magazine</span>
+</div>
+
+<div class="mag-block">
+<h3 class="mag-name"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>[CCC] Weekly news letter</h3>
 <p class="weekly-desc">その週のニュース記事などをいくつかピックアップして解説などを加えてレポートにまとめています。まだ試行錯誤中です。このレポートはポッドキャスト（音声版）も試作しています。</p>
 <div id="homeLatest"></div>
 <ul class="prev-list" id="homePrev"></ul>
-<div class="card-foot">
+<div class="mag-links">
 <a class="text-link" href="#/weekly">過去のレポート一覧<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="text-link" href="https://drive.google.com/drive/folders/1GEOpN__4kGRtO_jyK0rM_ZG4nBPvUuEj?usp=drive_link" target="_blank" rel="noopener">ポッドキャスト一覧<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg></a>
 <a class="text-link" href="https://drive.google.com/drive/folders/1bBHk4gXtPCOytZXQP7KHJXSqCBA2zDOr?usp=drive_link" target="_blank" rel="noopener">過去のレポート（フォルダ）<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg></a>
 </div>
-</article>
+</div>
 
-<article class="card" aria-labelledby="home-daily-title">
-<div class="card-head">
-<h2 class="card-title" id="home-daily-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0V9"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></svg>日々の情報発信</h2>
-<span class="card-kicker">Daily Updates</span>
-</div>
-<ul class="daily-list">
-<li>
-<div class="daily-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></div>
-<div class="daily-body">
-<div class="daily-name"><a href="#/note">CC-Commonsのnote</a><span class="daily-freq">だいたい毎日更新</span></div>
-<p class="daily-desc">『戦略的キャリア構築』の支援を目標に、実践知を発信します。</p>
-</div>
-<a class="btn sm daily-go" href="https://note.com/cc_commons" target="_blank" rel="noopener">読む</a>
-</li>
+<ul class="daily-list mag-others">
 <li>
 <div class="daily-ic"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0V9"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></svg></div>
 <div class="daily-body">
