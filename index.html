@@ -165,6 +165,9 @@ main{padding:16px 0 8px}
 .issue-main a{color:var(--ink);font-weight:500;font-size:14.5px}
 .issue-main a:hover{color:var(--green)}
 .issue-list li.is-latest{background:var(--sage-soft);border:1px solid var(--line);border-radius:10px;padding-left:10px;padding-right:10px}
+.intro-title{font-size:17px;margin:0 0 8px}
+.intro-desc{margin:0 0 14px}
+.intro-btns{display:flex;gap:10px;flex-wrap:wrap}
 .latest-article-title{font-size:15px;font-weight:700;line-height:1.55;margin:0 0 10px}
 .latest-article-title a{color:var(--ink)}
 .latest-article-title a:hover{color:var(--green)}
@@ -346,8 +349,8 @@ html{scroll-behavior:auto}
 <p>日々の発信はnoteで行っています。</p>
 </div>
 <article class="card">
-<h3 style="margin:0 0 8px;font-size:17px">CC-Commonsのnote</h3>
-<p style="margin:0 0 14px">『戦略的キャリア構築』の支援を目標に、最近の話題を解説しながら自律的なキャリアを切り拓くための実践知を発信します。だいたい毎日更新しています。</p>
+<h3 class="intro-title">CC-Commonsのnote</h3>
+<p class="intro-desc">『戦略的キャリア構築』の支援を目標に、最近の話題を解説しながら自律的なキャリアを切り拓くための実践知を発信します。だいたい毎日更新しています。</p>
 <a class="btn primary" href="https://note.com/cc_commons" target="_blank" rel="noopener">note.com/cc_commons へ移動<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg></a>
 </article>
 <article class="card">
@@ -439,14 +442,21 @@ html{scroll-behavior:auto}
 <section class="view" id="view-weekly" aria-label="Weekly news letter">
 <div class="page-head">
 <h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>[CCC] Weekly news letter</h2>
-<p>cc-commonsが発行しているレポートです。その週のニュース記事などをいくつかピックアップして解説などを加えてレポートにまとめています。まだ試行錯誤中です。このレポートはポッドキャスト（音声版）も試作しています。</p>
+<p>cc-commonsが発行している週刊レポートです。</p>
 </div>
-<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
+<article class="card">
+<h3 class="intro-title">[CCC] Weekly news letter</h3>
+<p class="intro-desc">その週のニュース記事などをいくつかピックアップして解説などを加えてレポートにまとめています。まだ試行錯誤中です。このレポートはポッドキャスト（音声版）も試作しています。</p>
+<div class="intro-btns">
 <a class="btn" href="https://drive.google.com/drive/folders/1bBHk4gXtPCOytZXQP7KHJXSqCBA2zDOr?usp=drive_link" target="_blank" rel="noopener">過去のレポートはこちら（フォルダ）</a>
 <a class="btn" href="https://drive.google.com/drive/folders/1GEOpN__4kGRtO_jyK0rM_ZG4nBPvUuEj?usp=drive_link" target="_blank" rel="noopener">ポッドキャスト（音声ファイル）はこちら</a>
 </div>
+</article>
 <article class="card">
-<h3 style="margin:0 0 6px;font-size:16px">バックナンバー（新しい順）</h3>
+<div class="card-head">
+<h2 class="card-title"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>バックナンバー</h2>
+<span class="card-kicker">Back Numbers</span>
+</div>
 <ul class="issue-list" id="archiveList"></ul>
 </article>
 </section>
@@ -1019,7 +1029,7 @@ function prevRow(it){
   return h;
 }
 function archiveRow(it, isLatest){
-  var h = '<li><span class="issue-main"><span class="issue-date">'+esc(fmtDate(it.date))+'</span><span class="issue-no">'+esc(issueLabel(it.date))+'</span>';
+  var h = '<li'+(isLatest?' class="is-latest"':'')+'><span class="issue-main"><span class="issue-date">'+esc(fmtDate(it.date))+'</span><span class="issue-no">'+esc(issueLabel(it.date))+'</span>';
   if(isLatest){h += '<span class="badge">最新号</span>';}
   h += '</span><span class="issue-actions"><a class="mini-btn" href="'+esc(it.doc)+'" target="_blank" rel="noopener">'+READ_ICON+'レポートを読む</a>';
   if(it.audio){h += '<a class="mini-btn" href="'+esc(it.audio)+'" target="_blank" rel="noopener">'+AUDIO_ICON+'音声版を聴く</a>';}
