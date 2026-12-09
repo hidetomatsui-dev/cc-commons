@@ -49,11 +49,14 @@ svg.ic.sm{width:15px;height:15px}
 /* ===== Header + Index (sticky) ===== */
 .site-head{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
 .head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--head-h)}
-.brand{display:flex;flex-direction:column;line-height:1.15;color:var(--ink)}
+.brand{display:flex;flex-direction:row;align-items:center;gap:18px;line-height:1.15;color:var(--ink);min-width:0}
 .brand:hover{text-decoration:none}
-.brand-name{font-size:27px;font-weight:700;letter-spacing:.01em}
+.brand-main{display:flex;flex-direction:column;gap:2px;min-width:0}
+.brand-name{font-size:27px;font-weight:700;letter-spacing:.01em;white-space:nowrap}
 .brand-name span{color:var(--green)}
-.brand-sub{font-size:10px;letter-spacing:.18em;color:var(--ink-2);font-weight:500}
+.brand-desc{font-size:11px;color:var(--ink-2);font-weight:400;line-height:1.45}
+.brand-catch{font-size:16px;font-weight:700;color:var(--ink);white-space:nowrap}
+.brand-catch span{color:var(--green)}
 .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-strong);background:var(--card);color:var(--green);border-radius:8px;padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer;min-height:44px}
 .btn:hover{text-decoration:none;border-color:var(--green)}
 .btn.primary{background:var(--green);border-color:var(--green);color:#fff}
@@ -69,17 +72,8 @@ svg.ic.sm{width:15px;height:15px}
 .indexnav a[aria-current="page"]{color:var(--green);font-weight:700;border-bottom-color:var(--green)}
 .indexnav a[aria-current="page"] svg.ic{stroke:var(--green)}
 
-/* ===== Intro ===== */
-.intro{border-bottom:1px solid var(--line)}
-.intro-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 24px 18px}
-.intro h1{font-size:27px;line-height:1.35;margin:0 0 4px;font-weight:700;letter-spacing:.01em}
-.intro h1 .accent{color:var(--green)}
-.intro p{margin:0;color:var(--ink-2);font-size:14px;max-width:760px}
-.intro-art{flex:0 0 auto}
-.intro-art svg{width:120px;height:76px;stroke:var(--sage);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
-
 /* ===== Layout / cards ===== */
-main{padding:18px 0 8px}
+main{padding:16px 0 8px}
 .view{display:none}
 .view.active{display:block}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
@@ -198,19 +192,21 @@ footer{border-top:1px solid var(--line);margin-top:22px;padding:15px 0 calc(18px
 }
 @media (max-width:767px){
 .wrap{padding:0 15px}
-.intro-inner{padding:13px 15px 14px}
-.intro h1{font-size:22px}
-.intro p{font-size:13px}
-.intro-art{display:none}
-.brand-name{font-size:23px}
-.brand-sub{font-size:8.5px}
-.head-inner{height:58px}
+.brand{gap:11px}
+.brand-name{font-size:22px}
+.brand-desc{font-size:10px}
+.brand-catch{font-size:12.5px}
+.head-inner{height:auto;min-height:58px;padding-top:7px;padding-bottom:7px}
 .btn.contact-btn{padding:8px 12px;font-size:13px}
 .cat-grid{grid-template-columns:repeat(2,1fr)}
 .link-grid{grid-template-columns:1fr}
 .card{padding:15px 15px}
 .latest-date{font-size:19px}
 .indexnav a{padding:0 12px;font-size:13.5px}
+}
+@media (max-width:560px){
+.brand-desc{display:none}
+.brand-catch{font-size:11.5px}
 }
 @media (prefers-reduced-motion: reduce){
 html{scroll-behavior:auto}
@@ -222,8 +218,11 @@ html{scroll-behavior:auto}
 <header class="site-head">
 <div class="wrap head-inner">
 <a class="brand" href="#/" aria-label="CC-Commons トップへ">
+<span class="brand-main">
 <span class="brand-name">CC<span>-</span>Commons</span>
-<span class="brand-sub">CAREER CONSULTING &amp; KNOWLEDGE SHARING</span>
+<span class="brand-desc">国家資格キャリアコンサルタントとしての活動や、キャリアをめぐる情報、実務に役立つ知識を共有する活動拠点。</span>
+</span>
+<span class="brand-catch">キャリアを考える。<span>知を分かち合う。</span></span>
 </a>
 <a class="btn primary contact-btn" href="#/contact">
 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
@@ -240,18 +239,6 @@ html{scroll-behavior:auto}
 </div>
 </nav>
 </header>
-
-<div class="intro">
-<div class="wrap intro-inner">
-<div>
-<h1>キャリアを考える。<span class="accent">知を分かち合う。</span></h1>
-<p>国家資格キャリアコンサルタントとしての活動や、キャリアをめぐる情報、実務に役立つ知識を共有する活動拠点。</p>
-</div>
-<div class="intro-art" aria-hidden="true">
-<svg viewBox="0 0 120 76"><path d="M60 72 V38"/><path d="M60 50 C48 50 40 42 39 30 C51 31 59 39 60 50Z"/><path d="M60 42 C72 42 80 34 81 21 C69 22 61 30 60 42Z"/><path d="M60 58 C52 58 46 52 45 44"/><path d="M14 72 H106"/></svg>
-</div>
-</div>
-</div>
 
 <main class="wrap">
 
