@@ -898,7 +898,7 @@ html{scroll-behavior:auto}
 <script>
 (function(){
 "use strict";
-var issues = JSON.parse(document.getElementById('issuesData').textContent);
+var issues = JSON.parse(document.getElementById('issuesData').textContent.replace(/<!--[\s\S]*?-->/g, ''));
 var linksData = JSON.parse(document.getElementById('linksData').textContent);
 var cats = linksData.categories;
 var links = linksData.links;
