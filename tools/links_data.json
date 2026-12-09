@@ -1,0 +1,410 @@
+{
+ "categories": [
+  {
+   "id": "cat1",
+   "name": "資格の登録・更新"
+  },
+  {
+   "id": "cat2",
+   "name": "最新の法令に関する情報"
+  },
+  {
+   "id": "cat3",
+   "name": "関連する法律"
+  },
+  {
+   "id": "cat4",
+   "name": "実務支援・労働市場データ"
+  },
+  {
+   "id": "cat5",
+   "name": "資格団体・試験機関"
+  },
+  {
+   "id": "cat6",
+   "name": "助成金・支援制度"
+  },
+  {
+   "id": "cat7",
+   "name": "自己理解の深化ツール"
+  }
+ ],
+ "links": [
+  {
+   "cat": "cat1",
+   "catName": "資格の登録・更新",
+   "sub": "1-1. 登録と更新の手続き",
+   "title": "国家資格キャリアコンサルタントWebサイト（登録センター）",
+   "url": "https://www.career-touroku.org/koushin/",
+   "domain": "career-touroku.org"
+  },
+  {
+   "cat": "cat1",
+   "catName": "資格の登録・更新",
+   "sub": "1-1. 登録と更新の手続き",
+   "title": "厚生労働省：キャリアコンサルティング・キャリアコンサルタント",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/career_consultant.html",
+   "domain": "mhlw.go.jp"
+  },
+  {
+   "cat": "cat1",
+   "catName": "資格の登録・更新",
+   "sub": "1-1. 登録と更新の手続き",
+   "title": "厚生労働省：キャリアコンサルタントとして活動している方へ",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/career_consultant02.html",
+   "domain": "mhlw.go.jp"
+  },
+  {
+   "cat": "cat1",
+   "catName": "資格の登録・更新",
+   "sub": "1-1. 登録と更新の手続き",
+   "title": "キャリアコンサルタント講習検索サイト",
+   "url": "https://careerkousyu.mhlw.go.jp/",
+   "domain": "careerkousyu.mhlw.go.jp"
+  },
+  {
+   "cat": "cat1",
+   "catName": "資格の登録・更新",
+   "sub": "1-2. リスクに備える",
+   "title": "ACCN（オールキャリアコンサルタントネットワーク）の団体保険",
+   "url": "https://www.allccn.org/join/",
+   "domain": "allccn.org"
+  },
+  {
+   "cat": "cat1",
+   "catName": "資格の登録・更新",
+   "sub": "1-2. リスクに備える",
+   "title": "フリーランス協会 ベネフィットプラン（会員特典）",
+   "url": "https://www.freelance-jp.org/benefits",
+   "domain": "freelance-jp.org"
+  },
+  {
+   "cat": "cat2",
+   "catName": "最新の法令に関する情報",
+   "sub": "2-1. 最新の法改正・審議状況を知る",
+   "title": "厚生労働省：報道発表資料（プレスリリース）",
+   "url": "https://www.mhlw.go.jp/stf/houdou/index.html",
+   "domain": "mhlw.go.jp"
+  },
+  {
+   "cat": "cat2",
+   "catName": "最新の法令に関する情報",
+   "sub": "2-1. 最新の法改正・審議状況を知る",
+   "title": "厚生労働省：国会提出法案（閣法）",
+   "url": "https://www.mhlw.go.jp/stf/topics/bukyoku/soumu/hourei/index.html",
+   "domain": "mhlw.go.jp"
+  },
+  {
+   "cat": "cat2",
+   "catName": "最新の法令に関する情報",
+   "sub": "2-2. 法改正の「要約」と「影響」を知る",
+   "title": "労働政策研究・研修機構（JILPT）：メールマガジン・労働政策トピック",
+   "url": "https://www.jil.go.jp/kokunai/mm/index.html",
+   "domain": "jil.go.jp"
+  },
+  {
+   "cat": "cat2",
+   "catName": "最新の法令に関する情報",
+   "sub": "2-2. 法改正の「要約」と「影響」を知る",
+   "title": "都道府県労働局（東京労働局など）：「新着情報」や「法令・制度」",
+   "url": "https://jsite.mhlw.go.jp/tokyo-roudoukyoku/",
+   "domain": "jsite.mhlw.go.jp"
+  },
+  {
+   "cat": "cat2",
+   "catName": "最新の法令に関する情報",
+   "sub": "2-3. 法令の「原文」を確認する",
+   "title": "e-Gov法令検索",
+   "url": "https://elaws.e-gov.go.jp/",
+   "domain": "elaws.e-gov.go.jp"
+  },
+  {
+   "cat": "cat3",
+   "catName": "関連する法律",
+   "sub": "3-1. キャリアコンサルタントの「根拠」",
+   "title": "職業能力開発促進法",
+   "url": "https://laws.e-gov.go.jp/law/344AC0000000064",
+   "domain": "laws.e-gov.go.jp"
+  },
+  {
+   "cat": "cat3",
+   "catName": "関連する法律",
+   "sub": "3-2. 「働くルール」と「契約」",
+   "title": "労働基準法",
+   "url": "https://laws.e-gov.go.jp/law/322AC0000000049",
+   "domain": "laws.e-gov.go.jp"
+  },
+  {
+   "cat": "cat3",
+   "catName": "関連する法律",
+   "sub": "3-2. 「働くルール」と「契約」",
+   "title": "労働契約法",
+   "url": "https://laws.e-gov.go.jp/law/419AC0000000128",
+   "domain": "laws.e-gov.go.jp"
+  },
+  {
+   "cat": "cat3",
+   "catName": "関連する法律",
+   "sub": "3-3. 「ライフイベント」と「働き方」",
+   "title": "育児・介護休業法",
+   "url": "https://laws.e-gov.go.jp/law/403AC0000000076",
+   "domain": "laws.e-gov.go.jp"
+  },
+  {
+   "cat": "cat3",
+   "catName": "関連する法律",
+   "sub": "3-3. 「ライフイベント」と「働き方」",
+   "title": "高年齢者雇用安定法",
+   "url": "https://laws.e-gov.go.jp/law/346AC0000000068",
+   "domain": "laws.e-gov.go.jp"
+  },
+  {
+   "cat": "cat3",
+   "catName": "関連する法律",
+   "sub": "3-3. 「ライフイベント」と「働き方」",
+   "title": "女性活躍推進法",
+   "url": "https://laws.e-gov.go.jp/law/427AC0000000064",
+   "domain": "laws.e-gov.go.jp"
+  },
+  {
+   "cat": "cat3",
+   "catName": "関連する法律",
+   "sub": "3-4. 「職場環境」と「メンタルヘルス」",
+   "title": "労働施策総合推進法（通称：パワハラ防止法）",
+   "url": "https://laws.e-gov.go.jp/law/341AC0000000132",
+   "domain": "laws.e-gov.go.jp"
+  },
+  {
+   "cat": "cat3",
+   "catName": "関連する法律",
+   "sub": "3-4. 「職場環境」と「メンタルヘルス」",
+   "title": "労働安全衛生法",
+   "url": "https://laws.e-gov.go.jp/law/347AC0000000057",
+   "domain": "laws.e-gov.go.jp"
+  },
+  {
+   "cat": "cat3",
+   "catName": "関連する法律",
+   "sub": "3-5. 「お金」と「学び直し」",
+   "title": "雇用保険法",
+   "url": "https://laws.e-gov.go.jp/law/349AC0000000116",
+   "domain": "laws.e-gov.go.jp"
+  },
+  {
+   "cat": "cat4",
+   "catName": "実務支援・労働市場データ",
+   "sub": null,
+   "title": "job tag（職業情報提供サイト・日本版O-NET）",
+   "url": "https://shigoto.mhlw.go.jp/User/",
+   "domain": "shigoto.mhlw.go.jp"
+  },
+  {
+   "cat": "cat4",
+   "catName": "実務支援・労働市場データ",
+   "sub": null,
+   "title": "労働政策研究・研修機構（JILPT）",
+   "url": "https://www.jilpt.go.jp/",
+   "domain": "jilpt.go.jp"
+  },
+  {
+   "cat": "cat4",
+   "catName": "実務支援・労働市場データ",
+   "sub": null,
+   "title": "ハローワーク インターネットサービス",
+   "url": "https://www.hellowork.mhlw.go.jp/",
+   "domain": "hellowork.mhlw.go.jp"
+  },
+  {
+   "cat": "cat4",
+   "catName": "実務支援・労働市場データ",
+   "sub": null,
+   "title": "e-Stat（政府統計の総合窓口）",
+   "url": "https://www.e-stat.go.jp/",
+   "domain": "e-stat.go.jp"
+  },
+  {
+   "cat": "cat5",
+   "catName": "資格団体・試験機関",
+   "sub": null,
+   "title": "ACCN（オールキャリアコンサルタントネットワーク）",
+   "url": "https://www.allccn.org/",
+   "domain": "allccn.org"
+  },
+  {
+   "cat": "cat5",
+   "catName": "資格団体・試験機関",
+   "sub": null,
+   "title": "特定非営利活動法人 日本キャリア開発協会（JCDA）",
+   "url": "https://www.jcda-careera.jp/",
+   "domain": "jcda-careera.jp"
+  },
+  {
+   "cat": "cat5",
+   "catName": "資格団体・試験機関",
+   "sub": null,
+   "title": "特定非営利活動法人 キャリアコンサルティング協議会",
+   "url": "https://www.career-shiken.org/",
+   "domain": "career-shiken.org"
+  },
+  {
+   "cat": "cat5",
+   "catName": "資格団体・試験機関",
+   "sub": null,
+   "title": "日本キャリアデザイン学会",
+   "url": "https://career-design.org/",
+   "domain": "career-design.org"
+  },
+  {
+   "cat": "cat5",
+   "catName": "資格団体・試験機関",
+   "sub": null,
+   "title": "日本キャリア教育学会",
+   "url": "https://jssce.jp/",
+   "domain": "jssce.jp"
+  },
+  {
+   "cat": "cat5",
+   "catName": "資格団体・試験機関",
+   "sub": null,
+   "title": "日本キャリア・カウンセリング学会",
+   "url": "https://jacc.or.jp/",
+   "domain": "jacc.or.jp"
+  },
+  {
+   "cat": "cat5",
+   "catName": "資格団体・試験機関",
+   "sub": null,
+   "title": "産業・組織心理学会 (JAIOP)",
+   "url": "https://www.jaiop.jp/",
+   "domain": "jaiop.jp"
+  },
+  {
+   "cat": "cat5",
+   "catName": "資格団体・試験機関",
+   "sub": null,
+   "title": "経営行動科学学会 (JAAS)",
+   "url": "https://jaas-org.jp/",
+   "domain": "jaas-org.jp"
+  },
+  {
+   "cat": "cat6",
+   "catName": "助成金・支援制度",
+   "sub": "6-1. 対企業",
+   "title": "人材開発支援助成金（厚生労働省）",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/d01-1.html",
+   "domain": "mhlw.go.jp"
+  },
+  {
+   "cat": "cat6",
+   "catName": "助成金・支援制度",
+   "sub": "6-1. 対企業",
+   "title": "キャリアアップ助成金（厚生労働省）",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/part_haken/jigyounushi/career.html",
+   "domain": "mhlw.go.jp"
+  },
+  {
+   "cat": "cat6",
+   "catName": "助成金・支援制度",
+   "sub": "6-1. 対企業",
+   "title": "ミラサポplus（中小企業庁）",
+   "url": "https://mirasapo-plus.go.jp/",
+   "domain": "mirasapo-plus.go.jp"
+  },
+  {
+   "cat": "cat6",
+   "catName": "助成金・支援制度",
+   "sub": "6-2. 対個人",
+   "title": "教育訓練給付制度 検索システム（厚生労働省）",
+   "url": "https://www.kyufu.mhlw.go.jp/kensaku/",
+   "domain": "kyufu.mhlw.go.jp"
+  },
+  {
+   "cat": "cat6",
+   "catName": "助成金・支援制度",
+   "sub": "6-2. 対個人",
+   "title": "ハロートレーニング（厚生労働省）",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/hellotraining/index.html",
+   "domain": "mhlw.go.jp"
+  },
+  {
+   "cat": "cat6",
+   "catName": "助成金・支援制度",
+   "sub": "6-2. 対個人",
+   "title": "マナパス（文部科学省）",
+   "url": "https://manapass.mext.go.jp/",
+   "domain": "manapass.mext.go.jp"
+  },
+  {
+   "cat": "cat6",
+   "catName": "助成金・支援制度",
+   "sub": "6-3. 検索・まとめ",
+   "title": "J-Net21 支援情報ヘッドライン（中小機構）",
+   "url": "https://j-net21.smrj.go.jp/snavi/",
+   "domain": "j-net21.smrj.go.jp"
+  },
+  {
+   "cat": "cat6",
+   "catName": "助成金・支援制度",
+   "sub": "6-3. 検索・まとめ",
+   "title": "雇用・労働関係の助成金（厚生労働省・簡易パンフレット）",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/index.html",
+   "domain": "mhlw.go.jp"
+  },
+  {
+   "cat": "cat7",
+   "catName": "自己理解の深化ツール",
+   "sub": "7-1. 理論に基づいた自己理解ツール",
+   "title": "厚生労働省：マイジョブ・カード",
+   "url": "https://www.job-card.mhlw.go.jp/",
+   "domain": "job-card.mhlw.go.jp"
+  },
+  {
+   "cat": "cat7",
+   "catName": "自己理解の深化ツール",
+   "sub": "7-1. 理論に基づいた自己理解ツール",
+   "title": "16Personalities性格診断",
+   "url": "https://www.16personalities.com/ja",
+   "domain": "16personalities.com"
+  },
+  {
+   "cat": "cat7",
+   "catName": "自己理解の深化ツール",
+   "sub": "7-1. 理論に基づいた自己理解ツール",
+   "title": "適職診断NAVI",
+   "url": "https://tekishoku-navi.jp/",
+   "domain": "tekishoku-navi.jp"
+  },
+  {
+   "cat": "cat7",
+   "catName": "自己理解の深化ツール",
+   "sub": "7-1. 理論に基づいた自己理解ツール",
+   "title": "123test：Holland Code Career Test",
+   "url": "https://www.123test.com/career-test/",
+   "domain": "123test.com"
+  },
+  {
+   "cat": "cat7",
+   "catName": "自己理解の深化ツール",
+   "sub": "7-2. 直感的・実践的な自己理解ツール",
+   "title": "リクナビNEXT：グッドポイント診断",
+   "url": "https://next.rikunabi.com/goodpoint/",
+   "domain": "next.rikunabi.com"
+  },
+  {
+   "cat": "cat7",
+   "catName": "自己理解の深化ツール",
+   "sub": "7-2. 直感的・実践的な自己理解ツール",
+   "title": "ミイダス：コンピテンシー診断",
+   "url": "https://miidas.jp/",
+   "domain": "miidas.jp"
+  },
+  {
+   "cat": "cat7",
+   "catName": "自己理解の深化ツール",
+   "sub": "7-2. 直感的・実践的な自己理解ツール",
+   "title": "Indeed：エニアグラム適職診断",
+   "url": "https://jp.indeed.com/cm/enneagram",
+   "domain": "jp.indeed.com"
+  }
+ ]
+}

@@ -31,9 +31,8 @@ MAILMAG_OLD = "1e3N3iFjQZQSHFBvg-KXmZyWRxLjV4j9f"      # その _old
 PODCAST_FOLDER = "1GEOpN__4kGRtO_jyK0rM_ZG4nBPvUuEj"    # Podcast-[CCC] Weekly news letter
 PODCAST_OLD = "1OlDhbMuZ9rXwpDiCyaHYe0tnjOQULs3w"       # その _old
 
-START = "<!-- CCC_ISSUES_START -->"
-END = "<!-- CCC_ISSUES_END -->"
-TRIAL_DATE = "20261102"  # おためし号
+START = "<!-- CCC_ISSUES_JSON_START -->"
+END = "<!-- CCC_ISSUES_JSON_END -->"
 
 
 def drive_list(q):
@@ -87,26 +86,17 @@ def collect_audio():
 
 
 def render(docs, audio, through):
-    rows = []
+    """号データをJSON配列として生成する（ページ側のJSがこれを描画する）。"""
+    items = []
     for date in sorted(docs, reverse=True):
         if date > through:
             continue
-        label = f"{date}おためし号" if date == TRIAL_DATE else f"{date}号"
-        doc_url = f"https://docs.google.com/document/d/{docs[date]}/edit?usp=drive_link"
-        lines = [
-            '<div class="issue" role="listitem">',
-            f'<div class="issue-date">{label}</div>',
-            '<div class="issue-actions">',
-            f'<a class="mini-btn" href="{doc_url}" target="_blank" rel="noopener">読む ↗</a>',
-        ]
+        item = {"date": date,
+                "doc": f"https://docs.google.com/document/d/{docs[date]}/edit?usp=drive_link"}
         if date in audio:
-            audio_url = f"https://drive.google.com/file/d/{audio[date]}/view?usp=drive_link"
-            lines.append(
-                f'<a class="mini-btn audio" href="{audio_url}" target="_blank" rel="noopener">音声版 ↗</a>')
-        lines += ["</div>", "</div>"]
-        rows.append("\n".join(lines))
-    body = "\n".join(rows)
-    return f'<div class="issues" role="list" aria-label="各号一覧">\n{body}\n</div>'
+            item["audio"] = f"https://drive.google.com/file/d/{audio[date]}/view?usp=drive_link"
+        items.append(item)
+    return json.dumps(items, ensure_ascii=False, indent=1)
 
 
 def main():
