@@ -146,6 +146,14 @@ def main():
     def git(*a):
         subprocess.run(["git", "-C", str(REPO), *a], check=True)
 
+    # コミット用IDが未設定なら、このリポジトリ限りの設定を補う
+    for key, val in (("user.name", "hidetomatsui-dev"),
+                     ("user.email", "hideto.matsui@gmail.com")):
+        cur = subprocess.run(["git", "-C", str(REPO), "config", "--get", key],
+                             capture_output=True, text=True)
+        if cur.returncode != 0:
+            git("config", key, val)
+
     git("add", "index.html", "tools/published_through.txt")
     staged = subprocess.run(["git", "-C", str(REPO), "diff", "--cached", "--quiet"])
     if staged.returncode == 0:
