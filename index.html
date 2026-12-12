@@ -1022,7 +1022,7 @@ function catCount(id){return links.filter(function(l){return l.cat===id;}).lengt
 function latestHTML(it){
   var h = '<div class="latest"><div class="latest-top"><span class="latest-date">'+esc(fmtDate(it.date))+'</span><span class="badge">最新号</span><span class="latest-no">'+esc(issueLabel(it.date))+'</span></div>';
   h += '<div class="latest-actions"><a class="btn primary sm" href="'+esc(it.doc)+'" target="_blank" rel="noopener">'+READ_ICON+'レポートを読む</a>';
-  if(it.audio){h += '<a class="btn sm" href="'+esc(it.audio)+'" target="_blank" rel="noopener">'+AUDIO_ICON+'音声版を聴く</a>';}
+  if(it.audio){h += '<a class="btn primary sm" href="'+esc(it.audio)+'" target="_blank" rel="noopener">'+AUDIO_ICON+'音声版を聴く</a>';}
   h += '</div></div>';
   return h;
 }
